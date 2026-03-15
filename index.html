@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escolhendo a roupa pelo clima</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Clima de Hoje</h1>
+
+<button onclick="verClima()" id="btnClima" class="btnClima">
+Ver clima
+</button>
+
+<div class="info">
+
+<h2 id="cidade"></h2>
+
+<p id="temperatura"></p>
+
+<p id="clima"></p>
+
+</div>
+
+<div class="roupaCard">
+
+<h3 id="roupa"></h3>
+
+<img id="imagemRoupa">
+
+<a id="linkShopee" href="#" target="_blank">
+<button class="btnCompra">
+Ver na Shopee
+</button>
+</a>
+
+<button onclick="voltar()" id="btnVoltar" class="btnVoltar">
+Voltar
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+}
+</script>
+
+</body>
+</html>
